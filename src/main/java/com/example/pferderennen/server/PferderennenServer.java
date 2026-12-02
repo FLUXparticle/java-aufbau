@@ -116,6 +116,7 @@ public class PferderennenServer implements Anzeige {
         sendeEvent(text);
     }
 
+    @Override
     public void gewinnerAnzeigen(Pferd gewinner) {
         Pferd[] pferde = rennen.getPferde();
         for (int i = 0; i < pferde.length; i++) {
