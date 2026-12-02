@@ -6,7 +6,14 @@ public class ZahlenratenModel {
     private State state;
 
     public ZahlenratenModel() {
-        zahl = (int) (Math.random() * 1000) + 1;
+        this((int) (Math.random() * 1000) + 1);
+    }
+
+    ZahlenratenModel(int zahl) {
+        if (zahl < 1 || zahl > 1000) {
+            throw new IllegalArgumentException("Zahl muss zwischen 1 und 1000 liegen.");
+        }
+        this.zahl = zahl;
         versuche = 0;
     }
 
