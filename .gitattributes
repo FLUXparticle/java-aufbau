@@ -1,0 +1,2 @@
+# SQLite-Dateien sind binaer und duerfen keine Zeilenumbruch-Konvertierung erhalten.
+*.[dD][bB] binary
